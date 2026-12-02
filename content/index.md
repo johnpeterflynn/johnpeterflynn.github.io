@@ -31,7 +31,7 @@ I'm a **Senior Machine Learning Researcher** and founding employee at [Pipio](ht
 
 I completed my MSc in Computer Science at the [Technical University of Munich](https://www.tum.de/en/), where I wrote my thesis on graph neural networks under the supervision of [Prof. Matthias Nießner](https://niessnerlab.org//members/matthias_niessner/profile.html) in the [Visual Computing and AI Lab](https://niessnerlab.org/). Prior to that, I studied at the [University of California at Davis](https://www.ucdavis.edu/) (go ags 🥳), where I earned a BS in Electrical Engineering and Computer Engineering.
 
-I'm currently interested in video diffusion and 3D computer vision, with emerging interests in world models and AI safety. I'm particularly drawn to research that bridges digital models and physical reality.
+I'm interested in video diffusion, world models, and AI safety, particularly mechanistic interpretability. As generative models learn richer representations of the physical world, I think understanding what they've learned matters as much as what they can generate.
 
 ## Publications & Projects
 
