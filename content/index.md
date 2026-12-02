@@ -99,7 +99,7 @@ Master's thesis exploring graph neural networks for completing texture on partia
 
 <div class="pub-links">
 
-[GitHub](https://github.com/johnpeterflynn/surface-texture-inpainting-net) | [Thesis PDF](https://github.com/johnpeterflynn/surface-texture-inpainting-net/blob/main/docs/flynn_thesis_final.pdf) | [Video Demo](https://youtu.be/xjIRtMGdiQU)
+[GitHub](https://github.com/johnpeterflynn/surface-texture-inpainting-net) | [Thesis PDF](/static/flynn_masters_thesis.pdf) | [Video Demo](https://youtu.be/xjIRtMGdiQU)
 
 </div>
 

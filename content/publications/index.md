@@ -16,10 +16,10 @@ A complete list of my academic publications and projects.
 
 ## 2022
 
-### Surface Texture Inpainting Using Graph Neural Networks
+### [Free-Form Surface Texture Inpainting Using Graph Neural Networks](/static/flynn_masters_thesis.pdf)
 **John Flynn**
 Master's Thesis, Technical University of Munich
-[GitHub](https://github.com/johnpeterflynn/surface-texture-inpainting-net) | [Thesis PDF](https://github.com/johnpeterflynn/surface-texture-inpainting-net/blob/main/docs/flynn_thesis_final.pdf)
+[GitHub](https://github.com/johnpeterflynn/surface-texture-inpainting-net) | [Thesis PDF](/static/flynn_masters_thesis.pdf)
 
 ---
 
